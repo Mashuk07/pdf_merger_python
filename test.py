@@ -1,6 +1,6 @@
 from pypdf import PdfReader
 
-files = ["Final_Thesis.pdf", "Thesis_Maimun_(AI)_(1).pdf", "Thesis_Maimuna_(AI)_(2).pdf"]
+files = ["your_final_1.pdf", "your_file_2.pdf", "your_file_3.pdf"]
 
 for file in files:
     try:
